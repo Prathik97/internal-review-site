@@ -1,0 +1,11 @@
+{
+  "title": "Schrander Solutions — Salesforce CRM & AI",
+  "description": "Explore Salesforce CRM and AI solutions for pharma, hospitals, real estate, and D2C brands, review industry results, and book a free consultation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
